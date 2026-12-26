@@ -1,0 +1,56 @@
+/* D: the approved blue identity, with the editorial breathing room of C. */
+.blue-air .section{padding-block:clamp(78px,8.5vw,120px)}
+.blue-air .section h2,.blue-air #contact h2{font-size:clamp(34px,3.55vw,50px);line-height:1.09;letter-spacing:-.038em}
+.blue-air .brand-strip{background:#fff;padding:36px 0 42px}.blue-air .brand-head{margin-bottom:26px}.blue-air .brand-head h2{color:#51656b;font-weight:500;font-size:19px}
+.blue-air #expertise{background:#fff}.blue-air .task-header{margin-bottom:44px}.blue-air .task-controls{display:none}.blue-air .task-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 56px;overflow:visible;scroll-snap-type:none;border:0;padding:0;align-items:stretch}
+.blue-air .task:nth-child(n){border:0;border-top:1px solid #cbd9d7;padding:26px 0 27px;background:transparent;min-height:248px;max-width:none;gap:17px}.blue-air .task h3{white-space:normal;font-size:clamp(21px,1.9vw,25px);line-height:1.24;letter-spacing:-.024em}.blue-air .task-title{min-height:0}.blue-air .task-metric>strong{color:var(--teal);font-weight:600;font-size:clamp(35px,3.8vw,53px)}.blue-air .task:hover,.blue-air .task:focus-within{background:#f6faf9}.blue-air .task p{font-size:17px;line-height:1.55}.blue-air .task-diagnostic{margin-top:42px;background:#edf5f3;border:0;border-left:4px solid #165b60;padding:32px 38px}.blue-air .task-diagnostic h3{font-size:23px}
+.blue-air #cases{background:#203442}
+.blue-air #cases .case-header{margin-bottom:34px}
+.blue-air #cases .case{padding:42px 0 34px;column-gap:clamp(32px,5.5vw,78px);row-gap:25px}
+.blue-air #cases .case-results{background:#2b4553;border:0;border-left:3px solid #b9a883;padding:30px clamp(22px,3vw,40px);min-width:0;gap:26px;grid-template-rows:auto;align-content:center}
+.blue-air #cases .case-results>div{grid-template-columns:1fr;gap:9px}
+.blue-air #cases .case-results strong,.blue-air #cases .case-results>div:first-child strong{white-space:normal;overflow-wrap:break-word}
+.blue-air #cases .case-results-text strong,.blue-air #cases .case-results-text>div:first-child strong{font-size:clamp(25px,2.4vw,35px)}
+.blue-air #formats{background:white}
+.blue-air #formats .section-intro{margin-bottom:46px}
+.blue-air #formats .format-explorer{gap:clamp(30px,6vw,86px)}
+.blue-air #formats .format-panels{background:#edf4f3;border:1px solid #d6e5e2;border-radius:4px}
+.blue-air #formats .format-choice[aria-selected="true"]{background:#edf4f3}
+.blue-air #formats .format-panel{padding:clamp(26px,4.5vw,58px);overflow-wrap:break-word}
+.blue-air #formats .format-context>div{border-color:#c3d9d5}
+.blue-air #process{background:#203442}
+.blue-air #process .process-map{padding-top:30px}
+.blue-air #practice{background:#f6f7f6}
+.blue-air #practice .practice-layout{gap:clamp(42px,8vw,112px)}
+.blue-air #practice .affiliations article{border-color:#c2d0d0}
+.blue-air #contact .contact-grid{gap:clamp(32px,6vw,90px)}
+.blue-air #contact form{background:#fafcfb;color:#172e3c;border:1px solid #d0dedb;border-radius:5px;padding:clamp(24px,3.2vw,42px)}
+.blue-air #contact form p,.blue-air #contact form label{color:#405a61}
+.blue-air #contact form input:not([type=checkbox]),.blue-air #contact form textarea{background:#fff;color:#172e3c;border-color:#a6bcba;border-radius:3px}
+.blue-air #contact form input::placeholder,.blue-air #contact form textarea::placeholder{color:#647b7e}
+.blue-air #contact form .agree a{color:#165b60}
+.blue-air #contact form .btn{background:#165b60;color:white;border-color:#165b60}
+.blue-air #contact form .btn:disabled{background:#b9ceca;color:#405651;border-color:#b9ceca}
+.blue-air #about{background:#edf1f1}
+.blue-air #about .values article{border-color:#c0d0ce}
+.blue-air #about blockquote{margin:55px 0 8px;font-size:clamp(23px,2.05vw,30px);line-height:1.35;letter-spacing:-.035em;font-weight:500}
+.blue-air #cases .case[hidden],.blue-air #formats .format-panel[hidden]{display:none!important}
+@media(min-width:1000px){.blue-air #about blockquote{white-space:nowrap}}
+@media(max-width:740px){
+.blue-air .section{padding-block:62px}.blue-air .section h2,.blue-air #contact h2{font-size:clamp(32px,8vw,40px)}
+.blue-air .brand-strip{padding:24px 0 32px}.blue-air .task-header{margin-bottom:28px}
+.blue-air .task-grid{grid-template-columns:1fr;gap:10px}.blue-air .task:nth-child(n){min-height:0;padding:23px 0 26px}.blue-air .task-diagnostic{padding:26px 24px}
+.blue-air #cases .case{padding:28px 0;gap:20px}.blue-air #cases .case-results{padding:23px;min-height:0;border-left:3px solid #b9a883}
+.blue-air #formats .section-intro{margin-bottom:28px}.blue-air #formats .format-explorer{gap:24px}.blue-air #formats .format-panel{padding:24px}
+.blue-air #practice .practice-layout{gap:28px}.blue-air #contact form{padding:22px 19px}.blue-air #about blockquote{margin:34px 0 0}
+}
+
+/* Process descriptions: consistent starting line and balanced wrapping. */
+.blue-air #process{padding-block:clamp(78px,8.5vw,120px)}
+.blue-air #process .steps p{line-height:1.55;text-wrap:pretty}
+.blue-air #process .process-free{display:inline;white-space:normal;position:static;transform:none;width:auto}
+@media(min-width:1081px){
+.blue-air #process .steps li,.blue-air #process .steps li:last-child{padding-inline:8px;gap:28px}
+.blue-air #process .steps h3{min-height:2.48em;margin-bottom:16px;text-wrap:balance;font-size:clamp(18px,1.58vw,21px)}
+.blue-air #process .steps p{font-size:clamp(15px,1.29vw,17px);line-height:1.55;text-wrap:balance;margin:0 auto;max-width:23ch}
+}

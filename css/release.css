@@ -1,0 +1,9 @@
+/* Release-only controls and accessible form feedback. */
+#contact .hp-field{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;left:-10000px!important;pointer-events:none!important}
+#contact #formStatus:empty{display:none}
+#contact #formStatus{margin-top:12px;line-height:1.55;font-size:15px}
+#contact #formStatus[data-state="success"]{color:#165b60;font-weight:600}
+#contact #formStatus[data-state="error"]{color:#9a2727;font-weight:600}
+#contact form .btn:disabled{opacity:1;color:#405651}
+#contact form input:focus-visible,#contact form textarea:focus-visible,#contact form button:focus-visible,#contact form a:focus-visible{outline:2px solid #165b60;outline-offset:3px}
+#contact form .agree input{accent-color:#165b60}
